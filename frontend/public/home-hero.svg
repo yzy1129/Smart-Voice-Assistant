@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 240) rotate(55) scale(520)">
+      <stop stop-color="#00FFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00FFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(540 310) rotate(125) scale(520)">
+      <stop stop-color="#409EFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#409EFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g3" x1="260" y1="240" x2="600" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FFFF"/>
+      <stop offset="1" stop-color="#409EFF"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#g1)"/>
+  <rect width="800" height="800" fill="url(#g2)"/>
+
+  <g filter="url(#blur)" opacity="0.35">
+    <circle cx="210" cy="560" r="78" fill="#00FFFF"/>
+    <circle cx="600" cy="560" r="96" fill="#409EFF"/>
+  </g>
+
+  <g opacity="0.95">
+    <path d="M400 174c92 0 167 75 167 167v118c0 92-75 167-167 167s-167-75-167-167V341c0-92 75-167 167-167Z" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+    <path d="M290 360c0-44 36-80 80-80h60c44 0 80 36 80 80v126c0 44-36 80-80 80h-60c-44 0-80-36-80-80V360Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+
+    <path d="M330 350h140" stroke="rgba(0,255,255,0.35)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M330 530h140" stroke="rgba(64,158,255,0.28)" stroke-width="4" stroke-linecap="round"/>
+
+    <circle cx="350" cy="420" r="26" fill="rgba(0,255,255,0.14)" stroke="url(#g3)" stroke-width="3"/>
+    <circle cx="450" cy="420" r="26" fill="rgba(0,255,255,0.14)" stroke="url(#g3)" stroke-width="3"/>
+
+    <path d="M360 480c0-18 15-33 33-33h14c18 0 33 15 33 33v18h-80v-18Z" fill="rgba(255,64,129,0.18)" stroke="rgba(255,64,129,0.28)" stroke-width="2"/>
+
+    <path d="M278 285l-36-18" stroke="rgba(255,255,255,0.18)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M522 285l36-18" stroke="rgba(255,255,255,0.18)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M285 290l-20-40" stroke="rgba(0,255,255,0.24)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M515 290l20-40" stroke="rgba(64,158,255,0.2)" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.25" stroke="rgba(255,255,255,0.18)" stroke-width="1">
+    <path d="M120 120h560v560H120z"/>
+    <path d="M160 160h480v480H160z"/>
+    <path d="M200 200h400v400H200z"/>
+  </g>
+</svg>
+

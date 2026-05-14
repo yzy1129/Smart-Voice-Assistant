@@ -1,0 +1,107 @@
+# ============================================
+# 智能语音助手项目 .gitignore
+# ============================================
+
+# --- 重复的源码备份 ---
+智能语音助手源码.zip
+智能语音助手源码/
+
+# --- IDE 和编辑器 ---
+.idea/
+.qoder/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-workspace
+
+# --- 操作系统生成文件 ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+*.whl
+.venv/
+venv/
+env/
+.python-version
+
+# --- Python 测试和覆盖率 ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# --- Node.js / 前端 ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# --- 前端构建输出和缓存 ---
+frontend/dist/
+frontend/output/
+frontend/.tmp/
+frontend/.localappdata/
+frontend/.npm-cache/
+
+# --- 环境变量和密钥 ---
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# --- 数据库文件 ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- 运行时上传文件 ---
+backend/uploads/
+
+# --- 运行时生成的音频文件 ---
+backend/audios/
+
+# --- 运行时输出和日志 ---
+backend/output/
+logs/
+*.log
+runtime/
+
+# --- 运行时生成的头像（保留 default.png） ---
+backend/assets/avatars/users/
+backend/assets/avatars/bots/*
+!backend/assets/avatars/bots/default.png
+
+# --- 临时文件 ---
+*.tmp
+*.temp
+.cache
+
+# --- 调试和临时脚本 ---
+backend/debug_search*.js
+backend/test_offline_chat.js
+backend/test_api_simple.py
+backend/test_sse.py
+test_voice_fix.py

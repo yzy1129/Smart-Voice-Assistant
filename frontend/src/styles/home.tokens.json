@@ -1,0 +1,89 @@
+{
+  "grid": {
+    "base": 8,
+    "scale": [8, 16, 24, 32, 40, 48]
+  },
+  "radii": {
+    "sm": 12,
+    "md": 18
+  },
+  "layout": {
+    "maxWidth": 1120
+  },
+  "typography": {
+    "fontSize": {
+      "h1": {
+        "min": 28,
+        "max": 40
+      },
+      "h2": 20,
+      "h3": 18,
+      "h4": 16,
+      "h5": 14,
+      "h6": 14,
+      "body": {
+        "min": 14,
+        "max": 16
+      },
+      "small": 14,
+      "micro": 12
+    },
+    "fontWeight": {
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "lineHeight": {
+      "tight": 1.1,
+      "normal": 1.5,
+      "relaxed": 1.6
+    }
+  },
+  "colors": {
+    "primary": {
+      "brand1": "var(--primary-color)",
+      "brand2": "#3b82f6",
+      "brand3": "#8b5cf6",
+      "brand4": "#f59e0b",
+      "brand5": "#22c55e",
+      "brand6": "#f43f5e"
+    },
+    "aux": {
+      "aux1": "#94a3b8",
+      "aux2": "#e2e8f0",
+      "aux3": "#0b1226"
+    },
+    "semantic": {
+      "success": "var(--brand-5)",
+      "warning": "var(--brand-4)",
+      "error": "var(--brand-6)",
+      "info": "var(--brand-2)"
+    },
+    "scheme": {
+      "dark": {
+        "bg": "#070a14",
+        "surface": "rgba(10, 14, 28, 0.6)",
+        "surface2": "rgba(10, 14, 28, 0.72)",
+        "text": "rgba(255, 255, 255, 0.92)",
+        "textMuted": "rgba(255, 255, 255, 0.72)",
+        "divider": "rgba(255, 255, 255, 0.08)",
+        "focus": "var(--primary-color)"
+      },
+      "light": {
+        "bg": "#f8fafc",
+        "surface": "rgba(255, 255, 255, 0.78)",
+        "surface2": "rgba(255, 255, 255, 0.9)",
+        "text": "rgba(2, 6, 23, 0.92)",
+        "textMuted": "rgba(2, 6, 23, 0.72)",
+        "divider": "rgba(2, 6, 23, 0.12)",
+        "focus": "var(--primary-color)"
+      }
+    }
+  },
+  "motion": {
+    "transition": {
+      "hover": "180ms cubic-bezier(0.2, 0, 0, 1)",
+      "pageFade": "300ms cubic-bezier(0.2, 0, 0, 1)"
+    }
+  }
+}
